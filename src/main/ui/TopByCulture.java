@@ -25,10 +25,12 @@ public class TopByCulture {
         List<String> favourite = database.getTopCultureRating();
         for (String s : favourite) {
             JButton button = new JButton(s);
-            button.setFont(new Font("Gotham", Font.BOLD, 15));
+            button.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 15));
             button.setPreferredSize(new Dimension(100, 30));
             button.setBackground(new Color(0x2C3048));
             button.setForeground(new Color(0xA6D2D7));
+            button.setOpaque(true);
+            button.setContentAreaFilled(true);
             frame.add(button);
         }
         frame.setVisible(true);

@@ -36,14 +36,16 @@ public class Find implements ActionListener {
         frame.add(priceButton);
     }
 
-    // EFFECTS: creates a generic button with font set to Gotham and size set to 20, 20 (x and y).
+    // EFFECTS: creates a generic button with font set to Arial and size set to 20, 20 (x and y).
     public JButton addButton(String title) {
         JButton button = new JButton(title);
-        button.setFont(new Font("Gotham", Font.BOLD, 15));
+        button.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 15));
         button.setPreferredSize(new Dimension(200, 50));
         button.setBorder(BorderFactory.createEtchedBorder());
         button.setForeground(new Color(0xA6D2D7));
         button.setBackground(new Color(0x2C3048));
+        button.setOpaque(true);
+        button.setContentAreaFilled(true);
         button.addActionListener(this);
         return button;
     }
